@@ -1,0 +1,66 @@
+body {
+    background-color: lightgreen;
+    display: flex;
+    align-items: flex-start;
+    padding: 40px;
+    margin: 0;
+ }   
+ .cal {
+    width: 90%;
+    max-width: 500px;
+    
+ }
+ 
+ #box {
+      margin-top: 200px;
+   margin-left: -400px;
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px ;
+    border-radius: 24px;
+    padding: 10px;
+    background-color: rgb(23, 214, 17);
+ 
+    max-width: 600px;
+     box-shadow: 5px 5px 40px rgb(62, 66, 62);
+    
+
+ }
+ #box button {
+    color: aliceblue;
+    border: 2px solid rgb(27, 26, 26);
+    border-radius: 24px;
+    height: 70px;
+    width: 90px;
+    background-color: rgb(29, 28, 28);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+
+ }
+ @media (max-width: 400px) {
+    #box button {
+        height: 60px;
+        font-size: 1.5vw;
+    }
+ }
+ #display {
+    background-color:rgb(2, 2, 2);
+    color: white;
+    position: relative;
+    transform: translate(8%, 0px);
+    width: 28%;
+    height: 70px;
+    border: 8px solid rgb(23, 214, 17);
+    font-size: 40px;
+    padding: 10px;
+    border-radius: 12px;
+    margin-top: 100px;
+    
+}
+#box .button {
+    background-color: orange;
+    color: black;
+}
